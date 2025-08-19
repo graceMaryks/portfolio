@@ -1,0 +1,196 @@
+:root {
+            --primary-color: #6366f1;
+            --secondary-color: #8b5cf6;
+            --accent-color: #06b6d4;
+            --dark-bg: #0f172a;
+            --card-bg: #1e293b;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --gradient-1: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+            --gradient-2: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%);
+       }
+
+body{ 
+
+    height:100vh;
+    background-color:var(--dark-bg);
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+
+
+.dark-bg{
+    background-color: var(--dark-bg) ;
+}
+
+.nav-item>a{
+color: var(--text-secondary) ;
+transition: transform .5s ease;
+}
+
+.nav-item>a:hover{
+
+color: var(--text-primary);
+transform: translateY(-6px);
+
+}
+
+.gradient{
+color: var(--secondary-color);
+
+}
+
+.main-head{
+        background:var(--gradient-1);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+
+}
+
+.hero{
+color: var(--text-secondary) ;
+
+}
+.btn-work{
+            background:var(--gradient-1);
+
+}
+
+.btn-work:hover{
+    color: white;
+    box-shadow: 2px 1px 25px white ;
+}
+.btn-work-1{
+    border: 2px solid var(--primary-color) ;
+color:var(--primary-color) ;
+
+
+}
+.btn-work-1:hover{
+      color: white;
+    background-color:var(--primary-color)  ;
+
+}
+.about-me{
+    color: var(--secondary-color);
+}
+.about-me-section{
+    background-color: var(--card-bg);
+    transition: transform .5s ease;
+
+}
+.about-me-section:hover{
+    box-shadow: 3px 5px 25px var(--text-secondary);
+transform: translateY(-6px);
+
+}
+.technical{
+        color: var(--secondary-color);
+
+}
+.technical-skill{
+       background-color: var(--card-bg);
+       width: 23%;
+           transition: transform .5s ease;
+
+ 
+}
+.logo{
+    color: var(--secondary-color);
+    font-size: 50px;
+}
+.html-bar{
+        height: 4px;
+
+}
+.purple-bar{
+        background-color: var(--secondary-color);
+
+}
+.technical-row {
+    gap: 20px;
+    
+
+}
+.technical-skill:hover{
+transform: translateY(-6px);
+    box-shadow: 3px 5px 50px var(--card-bg);
+
+
+}
+.featured{
+        gap: 20px;
+
+
+}
+.project-card{
+           background-color: var(--card-bg);
+
+}
+.gradient-1{
+     background-image: linear-gradient(to right, #4facfe 0%, #00f2fe 100%);;
+}
+.project-logo{
+    font-size: 50px;
+}
+.featured-pill{
+              background-color:#282972 ;
+              color: var(--primary-color);
+ 
+}
+
+.pill-container{
+    gap: 15px;
+}
+.live{
+    gap: 30px;
+    color: var(--primary-color);
+               transition: transform .5s ease;
+
+
+}
+.live:hover{
+    color: var(--secondary-color);
+
+}
+.live-1{
+                   transition: transform .5s ease;
+
+}
+.git-1{
+                   transition: transform .5s ease;
+
+}
+.livedemo:hover{
+        transform: translateY(-6px);
+
+}
+.git-1:hover{
+        transform: translateY(-6px);
+
+}
+.get-in-touch{
+        background-color: var(--card-bg);
+
+}
+.contact-section{
+    color: var(--text-secondary);
+}
+.circle-1{
+            background:var(--gradient-1);
+             width: 40px;
+    height: 40px;
+
+}
+.social
+{
+    gap: 20px;
+}
+.circle-1:hover{
+            transform: translateY(-6px);
+
+}
+.final-section{
+    background-color: var(--card-bg);
+   
+}
